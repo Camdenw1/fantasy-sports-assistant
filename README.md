@@ -2,6 +2,8 @@
 
 [**Try the 2026 draft board**](https://camden-weber.vercel.app/draft-board-2026.html) · [Project write-up](https://camden-weber.vercel.app/projects/fantasy-football)
 
+![2026 fantasy football draft board showing best available players, value picks, and rankings](https://github.com/user-attachments/assets/22560399-7a71-4ca7-ac24-91414d59ed92)
+
 I built this Python draft model for leagues with custom scoring. It rescores player projections for half-PPR, tight end premiums, and yardage bonuses, then blends the resulting ranks with an expert board and public draft-market signals. In the demo, the **Edge** column highlights where the model ranks a player earlier or later than those outside signals. The demo is a 2026 preseason archive.
 
 A personal hub for fantasy leagues across platforms, with the longer-term goal of

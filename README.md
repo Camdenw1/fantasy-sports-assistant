@@ -1,5 +1,9 @@
 # Fantasy Sports Assistant
 
+[**Try the 2026 draft board**](https://camden-weber.vercel.app/draft-board-2026.html) · [Project write-up](https://camden-weber.vercel.app/projects/fantasy-football)
+
+I built this Python draft model for leagues with custom scoring. It rescores player projections for half-PPR, tight end premiums, and yardage bonuses, then blends the resulting ranks with an expert board and public draft-market signals. In the demo, the **Edge** column highlights where the model ranks a player earlier or later than those outside signals. The demo is a 2026 preseason archive.
+
 A personal hub for fantasy leagues across platforms, with the longer-term goal of
 showing sports bets in the same place. The intended home screen should answer
 what needs attention across leagues, then let Camden reach the relevant lineup,
